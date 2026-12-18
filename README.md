@@ -22,6 +22,7 @@ Object Pooling was only used for shooting the bullets, where there is a BulletOb
 
 
 #Plugin usage (or my attempt of it going horribly wrong): 
+When I practiced programming for this exam, I was going to use the Charon Data Editor plugin from the Unity Asset store because I had no idea what kind of plugin I can make, nor have any idea how to make a plugin that is useful. Charon was supposed to help me make a small data table that contained the points for each enemy type from the regular enemies and the special 4th type with the red ufo for bonus points, and in previous attempts using it I thought that I can get away with having it referenced in the GameManager script via scriptable object because that is what happened for me before. When I tried doing it again for this exam it refused to allow me to do so, and I had to pivot hard with the remaining 40 minutes left of programming time. So, I looked through other plugins until I tried settling on the Scriptable Object Editor out of desperation, I thought maybe I can tweak the different scriptable object values with the plugin to mess around with the movement speeds of the enemies for testing in play mode, but even that did not work as when I tried modifying the data fields in editor with the plugin it refused to let me do so. So, it was basically useless. 
 
 
 
