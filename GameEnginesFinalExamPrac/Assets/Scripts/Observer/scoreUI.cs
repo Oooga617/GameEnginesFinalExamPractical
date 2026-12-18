@@ -13,6 +13,6 @@ public class scoreUI : Observer
 
     public override void Notify(Subject subject)
     {
-        scoreDisplay.text = "Score: " + GameManager.Instance.scoreCurrent;
+        scoreDisplay.text = "Score:" + GameManager.Instance.scoreCurrent;
     }
 }

@@ -3,9 +3,8 @@ using UnityEngine;
 
 public class GameManager : Singleton<GameManager>
 {
-    public int scoreHold = 0;
+
     public int scoreCurrent = 0;
-    public int combo = 0;
     bool isScoreDirty = false;
     UIManager uiManager;
     ShieldSpawner[] shieldSpawners = new ShieldSpawner[3];
@@ -39,8 +38,7 @@ public class GameManager : Singleton<GameManager>
 
     public void addScore(int s)
     {
-        scoreHold += s;
-        combo++;
+        scoreCurrent += s;
         isScoreDirty = true;
 
      
@@ -51,10 +49,7 @@ public class GameManager : Singleton<GameManager>
     {
         if (isScoreDirty == true)
         {
-            //scoreCurrent = GPlugin.ScoreUtils.CalcScore(scoreHold, combo);
             uiManager.updateScore();
-      
-            scoreHold = 0;
             isScoreDirty = false;
         }
     }

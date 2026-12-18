@@ -13,13 +13,13 @@ public class PlayerController : MonoBehaviour
 
     public PlayerStateContext _playerStateContext;
 
-    public ClientObjectPool ClientObjPool;
+    public BulletObjectPool BulletObjPool;
     public bool hasShot = false;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-        ClientObjPool = GetComponent<ClientObjectPool>();
+        BulletObjPool = GetComponent<BulletObjectPool>();
 
         _playerStateContext = new PlayerStateContext(this);
         idle = gameObject.AddComponent<PlayerIdle>();

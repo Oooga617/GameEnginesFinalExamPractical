@@ -20,7 +20,7 @@ public class PlayerShoot : MonoBehaviour, IPlayerState
 
     IEnumerator shootBullet()
     {
-        _playerController.ClientObjPool.Spawn();
+        _playerController.BulletObjPool.Spawn();
 
         yield return new WaitForSeconds(_playerController.shootCoolDown);
 
