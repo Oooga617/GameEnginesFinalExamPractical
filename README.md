@@ -26,7 +26,7 @@ When I practiced programming for this exam, I was going to use the Charon Data E
 
 
 
-#Resources used as I tried to scramble together finishing this:
+# Resources used as I tried to scramble together finishing this:
 
 Some of the scripts I wrote were taken from past Unity projects I made for practice for this upcoming final exam. 
 
