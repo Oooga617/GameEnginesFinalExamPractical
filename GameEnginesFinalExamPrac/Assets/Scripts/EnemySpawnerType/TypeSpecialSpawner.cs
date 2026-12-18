@@ -7,7 +7,6 @@ public class TypeSpecial : BreakableSpawner
     {
         //var typeData = spaceInvaders.GameData.EnemyTypes.Find(typeId);
         var enemy = Instantiate(ufoObj.GetComponent<Breakable>(), this.transform.position, Quaternion.identity);
-        enemy.GetComponent<Enemy>().enemyTypeId = "4";
 
 
 
