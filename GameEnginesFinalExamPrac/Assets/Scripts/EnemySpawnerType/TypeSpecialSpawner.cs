@@ -10,7 +10,7 @@ public class TypeSpecial : BreakableSpawner
         enemy.GetComponent<Enemy>().enemyTypeId = "4";
 
 
-        GameManager.Instance.initEnemy(enemy.GetComponent<Enemy>());
+
         /*if (typeData != null)
         {
             enemy.GetComponent<Enemy>().initID(typeData.Id);

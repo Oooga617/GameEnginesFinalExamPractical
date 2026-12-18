@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: 950ae29ff0ccae14d97e9cfde43500a5
-AssetOrigin:
-  serializedVersion: 1
-  productId: 397322
-  packageName: Runtime ScriptableObject Editor - TuneKit LiveData Lite
-  packageVersion: 2.0.0
-  assetPath: Assets/PaleFernStudio/TuneKit - LiveData/Core/Scripts/Overlay/LiveDataEditor.Inspector.cs
-  uploadId: 1005424

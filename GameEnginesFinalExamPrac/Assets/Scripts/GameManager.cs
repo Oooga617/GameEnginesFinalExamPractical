@@ -56,18 +56,7 @@ public class GameManager : Singleton<GameManager>
         
     }
 
-    public void initEnemy(Enemy e)
-    {
-        string idNumber = e.enemyTypeId;
-  
-        var pData = SIenemies.EnemyPointsList.Find(idNumber);
-        if (pData != null)
-        {
-            int index = int.Parse(idNumber);
-           //food.initFood(pointsData.PointsGive);
-            e.pointsGive = pData.PointsGiven;
-        }
-    }
+
 
     private void LateUpdate()
     {

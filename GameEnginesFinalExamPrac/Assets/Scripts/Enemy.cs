@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEditor;
 
 public class Enemy : Breakable
 {
@@ -9,6 +10,8 @@ public class Enemy : Breakable
     Rigidbody2D rb;
     Vector2 moveDir;
 
+    public EnemyData eData;
+
 
 
     void OnEnable()
@@ -16,6 +19,10 @@ public class Enemy : Breakable
         if (!rb)
             rb = GetComponent<Rigidbody2D>();
         moveDir = new Vector2(0, moveSpeed * -1);
+        pointsGive = eData.pointsOnKill;
+        moveSpeed = eData.moveSpeed;
+
+
     }
 
     protected override void OnDeath()

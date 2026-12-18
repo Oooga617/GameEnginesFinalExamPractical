@@ -14,7 +14,7 @@ public class RegularEnemySpawner : BreakableSpawner
         enemy.GetComponent<Enemy>().moveSpeed = enemy.GetComponent<Enemy>().moveSpeed + GameManager.Instance.difficultySubtract;
         enemy.GetComponent<Enemy>().fireSpeed = enemy.GetComponent<Enemy>().fireSpeed - GameManager.Instance.difficultySubtract;
 
-        GameManager.Instance.initEnemy(enemy.GetComponent<Enemy>());
+
         /*if (typeData != null)
         {
             enemy.GetComponent<Enemy>().initID(typeData.Id);

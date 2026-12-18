@@ -110,6 +110,7 @@ MonoBehaviour:
   enemyTypeId: 
   moveSpeed: 2
   fireSpeed: 3
+  pointsData: {fileID: 11400000, guid: ee87dcd17b711804994a2b85dd94454c, type: 2}
 --- !u!61 &4174817904136932508
 BoxCollider2D:
   m_ObjectHideFlags: 0

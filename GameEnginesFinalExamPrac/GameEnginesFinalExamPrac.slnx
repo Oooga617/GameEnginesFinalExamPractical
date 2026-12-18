@@ -2,6 +2,5 @@
   <Project Path="ScriptableObjectEditor.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
   <Project Path="gamedevware-charon-editor.csproj" />
-  <Project Path="LiveData.csproj" />
   <Project Path="gamedevware-charon.csproj" />
 </Solution>
