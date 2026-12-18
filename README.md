@@ -15,6 +15,14 @@ I used Observer for the score UI, where every time an enemy died the points text
 
 For State, it was only used for the player, where there is: idle, move, shoot, and dead. I separated the idle from the move states so that the game doesn't have to countlessly poll the logic for moving via rigidbody2D forces when the player doesn't use the A or D keys. Along with that, the player doesn't move when shooting so the shoot state separates the movement logic from the shooting logic to keep it accurate to the game by briefly pausing while shooting before transitioning back to the idle state. Finally, the dead state is meant to be used when the enemy bullets hit the player, where it's local scale briefly goes to 0 (to make it look like the player is dead), by which after the dealy it goes back to it's regular scale and go back to the idle state. However, there is a bug where apparently every time I shoot the bullet object hits the hitbox of the player causing it to die every time. I tried adding a delay to make it briefly invincible so it doesn't register the bullet but that didn't work. 
 
+#Dirty flag/Object Pooling:
+Dirty Flag was used for the UI elements being updated, for both the score and the lives display if I had time. Basically, there is a boolean that checks if the current score is changed, and so when the GameManager calls on the UIManager to update the score it only updates the UI for one frame only and resets in LateUpdate(). This is to prevent any polling for UI updates when it doesn't need too. I would have added similar logic if I managed to touch on the lives counter. It was also used when implementing object pooling to reset the bullets into the object pool. 
+
+Object Pooling was only used for shooting the bullets, where there is a BulletObjectPool script that references the GameObject bullet with the Bullet script attached. As the player shooters only a certain amount of bullets can be instantiated before it recycles them as determined by the dirty flag in the bullet script. 
+
+
+#Plugin usage (or my attempt of it going horribly wrong): 
+
 
 
 #Resources used as I tried to scramble together finishing this:
