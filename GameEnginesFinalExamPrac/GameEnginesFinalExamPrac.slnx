@@ -1,5 +1,8 @@
 ﻿<Solution>
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="TableForge.Editor.csproj" />
   <Project Path="gamedevware-charon-editor.csproj" />
+  <Project Path="TableForge.Demo.csproj" />
+  <Project Path="TableForge.Runtime.csproj" />
   <Project Path="gamedevware-charon.csproj" />
 </Solution>

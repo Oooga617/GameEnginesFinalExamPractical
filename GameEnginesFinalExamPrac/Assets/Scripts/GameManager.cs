@@ -1,5 +1,7 @@
 using UnityEngine;
+using UnityEngine.InputSystem.XR;
 using Assets.GameData;
+
 
 
 public class GameManager : Singleton<GameManager>
@@ -9,10 +11,10 @@ public class GameManager : Singleton<GameManager>
     bool isScoreDirty = false;
     UIManager uiManager;
     ShieldSpawner[] shieldSpawners = new ShieldSpawner[3];
-    BreakableSpawner[] eSpawners = new BreakableSpawner[7];
+    BreakableSpawner[] eSpawners = new BreakableSpawner[21];
     [SerializeField] int enemiesToKill;
     public float difficultySubtract = 0;
-    [SerializeField] SIEnemies enemyPointsData;
+    [SerializeField] SIEnemies SIenemies;
     
     void OnEnable()
     {
@@ -59,7 +61,7 @@ public class GameManager : Singleton<GameManager>
     {
         string idNumber = e.enemyTypeId;
   
-        var pData = enemyPointsData.EnemyPointsList.Find(idNumber);
+        var pData = SIenemies.EnemyPointsList.Find(idNumber);
         if (pData != null)
         {
             int index = int.Parse(idNumber);
