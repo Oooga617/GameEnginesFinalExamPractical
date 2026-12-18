@@ -2,3 +2,41 @@
 John Philip Underwood, Student #: 100982375
 
 2026/12/18
+
+
+#Singleton/Factory:
+
+For Singleton, I made it where on the start it instantiates the spawners, but also reference the UIManager script to update it when points are given from killing enemies, and it was supposed to have it where when enemies are spawned an integer number counts up to keep track of the enemies alive. Every time you killed an enemy it will tick down until it hits zero, where it will "start another wave" by respawning the enemies against except go into each spawner and subtract the fire speed (so they shoot faster) and increase the move speed. 
+
+For Factory I used it for spawning in both enemies and shields. What I did was there is a base class script called Breakable, which upon getting hit by bullets from the player is supposed to be disabled. The shield prefab has that script attached along with the pieces of it that make it up, as the bullets chip away and show damage over time. The enemies have the base Enemy class that inherit from Breakable, which has a completely different behavior where it has points to give and a move speed, and if I had the time the timed delay in shooting back. So, the GameManager collects the references to the ShieldSpawners and EnemySpawners to make them spawn their respective game objects. The EnemySpawners originally were to have it that it assigns the points values based on the id from the Charon Data Editor, but the Game Manager refused to reference the scriptable object holding these values so I had to quickly pivot. 
+
+#Observer/State:
+I used observer for the score UI, where every time an enemy died the points text gets updated to display the current score of the player from the GameManager instance having a public method that calls on the UImanager, as it is the subject that the scoreUI script is observing as the observer. When it gets notified it updates the TextMeshProUGUI text display to reflect the current score. If I had time I would have also included a small counter displaying the current lives of the player as another observer.
+
+
+
+#Resources used as I tried to scramble together finishing this:
+
+Some of the scripts I wrote were taken from past Unity projects I made for practice for this upcoming final exam. 
+
+Aseprite (making sprites)
+
+https://discussions.unity.com/t/how-do-i-assign-a-variable-the-proper-sprite-in-the-script-c/210913
+
+https://discussions.unity.com/t/how-to-change-scale-of-a-gameobject-in-run-time/459315
+
+https://stackoverflow.com/questions/22430503/unity-4-3-2d-how-to-assign-programmatically-sprites-to-an-object
+
+https://assetstore.unity.com/packages/tools/utilities/scriptableobject-data-editor-292635#description
+
+https://docs.unity.com/en-us/engine/6000.5/manual/scripting/fundamental-unity-types/class-scriptable-object
+
+https://docs.unity3d.com/6000.2/Documentation/ScriptReference/Rigidbody2D-linearVelocityX.html
+
+https://docs.unity.com/en-us/engine/6000.3/script-reference/unityengine/scriptableobject
+
+https://assetstore.unity.com/packages/tools/visual-scripting/charon-game-data-editor-95117
+
+https://assetstore.unity.com/packages/tools/utilities/tableforge-scriptableobject-management-tool-326608
+
+
