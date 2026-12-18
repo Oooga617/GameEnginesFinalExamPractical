@@ -8,7 +8,9 @@ public class GameManager : Singleton<GameManager>
     bool isScoreDirty = false;
     UIManager uiManager;
     ShieldSpawner[] shieldSpawners = new ShieldSpawner[3];
-    EnemySpawner[] eSpawners = new EnemySpawner[3];
+    EnemySpawner[] eSpawners = new EnemySpawner[7];
+    [SerializeField] int enemiesToKill;
+    public float difficultySubtract = 0;
     
     void OnEnable()
     {
@@ -33,16 +35,27 @@ public class GameManager : Singleton<GameManager>
         foreach (var i in eSpawners)
         {
             i.spawn();
+            enemiesToKill++;
         }
+        difficultySubtract += 0.2f;
     }
 
     public void addScore(int s)
     {
         scoreCurrent += s;
         isScoreDirty = true;
-
+        enemiesToKill--;
+        if (enemiesToKill <=0)
+        {
+            spawnEnemies();
+        }
      
         
+    }
+
+    void initEnemy(Enemy e)
+    {
+
     }
 
     private void LateUpdate()
