@@ -1241,9 +1241,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 773359283}
-  - component: {fileID: 773359286}
   - component: {fileID: 773359285}
   - component: {fileID: 773359284}
+  - component: {fileID: 773359286}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
