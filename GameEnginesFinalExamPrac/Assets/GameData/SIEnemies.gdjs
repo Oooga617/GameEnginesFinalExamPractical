@@ -1,7 +1,7 @@
 { 
 	"ToolsVersion": "2026.2.1.0", 
-	"RevisionHash": "6b25a1c54c73d9c6f8109123", 
-	"ChangeNumber": 2, 
+	"RevisionHash": "6b25aa5ca15da86c289f78c7", 
+	"ChangeNumber": 5, 
 	"Collections": { 
 		"ProjectSettings": [ 
 			{ 
@@ -251,6 +251,45 @@
 				] 
 			}, 
 			{ 
+				"Id": "6b25aa4aa15da86c289f78c6", 
+				"Name": "EnemyPoints", 
+				"DisplayName": "Enemy Points", 
+				"Type": 0, 
+				"Description": null, 
+				"IdGenerator": 0, 
+				"Specification": null, 
+				"Properties": [ 
+					{ 
+						"Id": "6b25aa4aa15da86c289f78c4", 
+						"SharedProperty": null, 
+						"Name": "Id", 
+						"DisplayName": "Id", 
+						"Description": "", 
+						"DataType": 0, 
+						"DefaultValue": null, 
+						"Uniqueness": 1, 
+						"Requirement": 3, 
+						"ReferenceType": null, 
+						"Size": 0, 
+						"Specification": "" 
+					}, 
+					{ 
+						"Id": "6b25aa4aa15da86c289f78c5", 
+						"SharedProperty": null, 
+						"Name": "pointsGiven", 
+						"DisplayName": "points Given", 
+						"Description": "", 
+						"DataType": 13, 
+						"DefaultValue": "0", 
+						"Uniqueness": 0, 
+						"Requirement": 2, 
+						"ReferenceType": null, 
+						"Size": 4, 
+						"Specification": "" 
+					} 
+				] 
+			}, 
+			{ 
 				"Id": "d40d8eb1a23248b69b252eea", 
 				"Name": "SchemaProperty", 
 				"DisplayName": "Properties", 
@@ -437,6 +476,24 @@
 			} 
 		], 
 		"SchemaProperty": [ 
+		], 
+		"EnemyPoints": [ 
+			{ 
+				"Id": "1", 
+				"pointsGiven": 100 
+			}, 
+			{ 
+				"Id": "2", 
+				"pointsGiven": 200 
+			}, 
+			{ 
+				"Id": "3", 
+				"pointsGiven": 300 
+			}, 
+			{ 
+				"Id": "4", 
+				"pointsGiven": 1000 
+			} 
 		] 
 	} 
 }

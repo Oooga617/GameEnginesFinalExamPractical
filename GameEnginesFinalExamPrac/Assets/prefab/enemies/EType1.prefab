@@ -30,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -3.2773335, y: -0.40652052, z: 0}
-  m_LocalScale: {x: 4.137147, y: 4.260317, z: 0.68887}
+  m_LocalScale: {x: 1.379049, y: 1.4201057, z: 0.68887}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -108,6 +108,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   pointsGive: 100
   enemyTypeId: 
+  moveSpeed: 2
+  fireSpeed: 3
 --- !u!61 &4174817904136932508
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -162,11 +164,11 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2834474109036798776}
-  m_BodyType: 1
+  m_BodyType: 0
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.0001
+  m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0
   m_GravityScale: 0

@@ -1,4 +1,5 @@
 using UnityEngine;
+using Assets.GameData;
 
 
 public class GameManager : Singleton<GameManager>
@@ -8,15 +9,16 @@ public class GameManager : Singleton<GameManager>
     bool isScoreDirty = false;
     UIManager uiManager;
     ShieldSpawner[] shieldSpawners = new ShieldSpawner[3];
-    EnemySpawner[] eSpawners = new EnemySpawner[7];
+    BreakableSpawner[] eSpawners = new BreakableSpawner[7];
     [SerializeField] int enemiesToKill;
     public float difficultySubtract = 0;
+    [SerializeField] SIEnemies enemyPointsData;
     
     void OnEnable()
     {
         uiManager = GetComponent<UIManager>();
         shieldSpawners = FindObjectsByType<ShieldSpawner>(FindObjectsSortMode.None);
-        eSpawners = FindObjectsByType<EnemySpawner>(FindObjectsSortMode.None);
+        eSpawners = FindObjectsByType<BreakableSpawner>(FindObjectsSortMode.None);
         if (shieldSpawners != null)
             spawnShields();
         spawnEnemies();
@@ -53,9 +55,17 @@ public class GameManager : Singleton<GameManager>
         
     }
 
-    void initEnemy(Enemy e)
+    public void initEnemy(Enemy e)
     {
-
+        string idNumber = e.enemyTypeId;
+  
+        var pData = enemyPointsData.EnemyPointsList.Find(idNumber);
+        if (pData != null)
+        {
+            int index = int.Parse(idNumber);
+           //food.initFood(pointsData.PointsGive);
+            e.pointsGive = pData.PointsGiven;
+        }
     }
 
     private void LateUpdate()

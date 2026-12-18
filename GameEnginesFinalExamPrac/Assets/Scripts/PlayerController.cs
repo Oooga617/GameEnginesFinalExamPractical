@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class PlayerController : MonoBehaviour
@@ -16,6 +17,7 @@ public class PlayerController : MonoBehaviour
     public BulletObjectPool BulletObjPool;
     public bool hasShot = false;
     public bool isDead = false;
+    bool dontGetHitByOwnBullet = false;
 
     void Start()
     {
@@ -44,14 +46,26 @@ public class PlayerController : MonoBehaviour
     {
         if (hasShot==false)
         {
+            StartCoroutine(invinceFrames());
             _playerStateContext.Transition(shoot);
+            
+            
             hasShot = true;
         }
             
     }
 
+    IEnumerator invinceFrames()
+    {
+        dontGetHitByOwnBullet = true;
+        yield return new WaitForSeconds(0.2f);
+        dontGetHitByOwnBullet = false;
+        yield return null;
+    }
+
     void goRespawn()
     {
+        Debug.Log("supposed to die");
         isDead = true;
         _playerStateContext.Transition(dead);
     }
@@ -60,7 +74,7 @@ public class PlayerController : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("bullet"))
         {
-            if (isDead==false)
+            if (isDead==false && dontGetHitByOwnBullet == true)
             {
                 goRespawn();
             }
