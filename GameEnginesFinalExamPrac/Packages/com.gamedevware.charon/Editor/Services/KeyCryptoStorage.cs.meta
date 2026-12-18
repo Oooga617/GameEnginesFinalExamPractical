@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: c3225e8da7c6b2c44886e82cf2d08f16
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 95117
+  packageName: Charon - Game Data Editor
+  packageVersion: 2026.3.4
+  assetPath: Packages/com.gamedevware.charon/Editor/Services/KeyCryptoStorage.cs
+  uploadId: 961224

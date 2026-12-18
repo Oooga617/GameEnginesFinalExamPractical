@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 8108250f010648b497e862e8f33c24fc
+timeCreated: 1738832835
+AssetOrigin:
+  serializedVersion: 1
+  productId: 95117
+  packageName: Charon - Game Data Editor
+  packageVersion: 2026.3.4
+  assetPath: Packages/com.gamedevware.charon/Runtime/GameDevWare.Charon.asmdef
+  uploadId: 961224

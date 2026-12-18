@@ -1,2 +1,4 @@
 ﻿<Solution>
+  <Project Path="gamedevware-charon-editor.csproj" />
+  <Project Path="gamedevware-charon.csproj" />
 </Solution>

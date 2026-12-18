@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 45b33f16ce16c4741bf546112794cfaa
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 95117
+  packageName: Charon - Game Data Editor
+  packageVersion: 2026.3.4
+  assetPath: Packages/com.gamedevware.charon/Editor/CSharp73GameDataFromAssetGenerator.cs
+  uploadId: 961224

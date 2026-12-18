@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 782a22b373ebae342b32742dfa0239eb
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 95117
+  packageName: Charon - Game Data Editor
+  packageVersion: 2026.3.4
+  assetPath: Packages/com.gamedevware.charon/Editor/Json/JsonPrimitive.cs
+  uploadId: 961224
