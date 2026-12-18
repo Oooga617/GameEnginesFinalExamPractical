@@ -35,7 +35,8 @@ public class Enemy : Breakable
 
     void FixedUpdate()
     {
-        rb.AddForce(moveDir);
+        //rb.AddForce(moveDir);
+        rb.linearVelocityY = (moveSpeed * -1);
 
     }
 }
