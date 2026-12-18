@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.InputSystem.XR;
 using Assets.GameData;
 
 
@@ -14,7 +13,7 @@ public class GameManager : Singleton<GameManager>
     BreakableSpawner[] eSpawners = new BreakableSpawner[21];
     [SerializeField] int enemiesToKill;
     public float difficultySubtract = 0;
-    [SerializeField] SIEnemies SIenemies;
+    public SIEnemies SIenemies;
     
     void OnEnable()
     {

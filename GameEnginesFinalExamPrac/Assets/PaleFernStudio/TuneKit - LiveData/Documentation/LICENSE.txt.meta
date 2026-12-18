@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1db67f4882bf7e948a8382a5e877ee24
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 397322
+  packageName: Runtime ScriptableObject Editor - TuneKit LiveData Lite
+  packageVersion: 2.0.0
+  assetPath: Assets/PaleFernStudio/TuneKit - LiveData/Documentation/LICENSE.txt
+  uploadId: 1005424

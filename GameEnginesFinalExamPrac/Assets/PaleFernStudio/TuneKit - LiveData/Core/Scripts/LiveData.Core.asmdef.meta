@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b55ae9c4a2f33a2458ce5988e10d4d67
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 397322
+  packageName: Runtime ScriptableObject Editor - TuneKit LiveData Lite
+  packageVersion: 2.0.0
+  assetPath: Assets/PaleFernStudio/TuneKit - LiveData/Core/Scripts/LiveData.Core.asmdef
+  uploadId: 1005424
