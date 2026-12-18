@@ -9,12 +9,13 @@ public class PlayerController : MonoBehaviour
     public Rigidbody2D rb;
 
     private IPlayerState
-        idle, move, shoot;
+        idle, move, shoot, dead;
 
     public PlayerStateContext _playerStateContext;
 
     public BulletObjectPool BulletObjPool;
     public bool hasShot = false;
+    public bool isDead = false;
 
     void Start()
     {
@@ -25,6 +26,7 @@ public class PlayerController : MonoBehaviour
         idle = gameObject.AddComponent<PlayerIdle>();
         move = gameObject.AddComponent<PlayerMove>();
         shoot = gameObject.AddComponent<PlayerShoot>();
+        dead = gameObject.AddComponent<PlayerRespawning>();
         _playerStateContext.Transition(idle);
     }
 
@@ -46,5 +48,22 @@ public class PlayerController : MonoBehaviour
             hasShot = true;
         }
             
+    }
+
+    void goRespawn()
+    {
+        isDead = true;
+        _playerStateContext.Transition(dead);
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("bullet"))
+        {
+            if (isDead==false)
+            {
+                goRespawn();
+            }
+        }
     }
 }
